@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "avetrion": {
+      "url": "https://avetrion.com/api/mcp"
+    }
+  }
+}

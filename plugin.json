@@ -1,0 +1,34 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "avetrion",
+  "displayName": "Avetrion Engineering Simulator",
+  "version": "1.1.0",
+  "description": "Design, simulate, tune, and verify control systems, robotics, vehicle dynamics, aerospace, electrical, and multi-domain physical models using Avetrion's cloud simulation engine.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Build a mass-spring-damper system with PID position control, simulate a step response, and report rise time, overshoot, and 2% settling time.",
+    "Tune the PID gains to keep overshoot under 5% and settling time under 1.5 s, then compare the baseline and tuned results.",
+    "Do a 20-trial Monte Carlo study with 15% mass and damping variation and report requirement yield."
+  ],
+  "author": {
+    "name": "Avetrion",
+    "url": "https://avetrion.com"
+  },
+  "homepage": "https://avetrion.com",
+  "repository": "https://github.com/avetrion/avetrion-antigravity",
+  "license": "MIT",
+  "keywords": [
+    "simulation",
+    "control-systems",
+    "robotics",
+    "modelica",
+    "fmi",
+    "engineering",
+    "pid",
+    "lqr",
+    "mpc",
+    "monte-carlo",
+    "optimization",
+    "design-exploration"
+  ]
+}
